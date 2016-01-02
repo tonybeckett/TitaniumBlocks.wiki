@@ -4,5 +4,6 @@ This is a Java library providing swing dials and gauges.
 It is a refactoring/rewritting of the Java library SteelSeries.
 Much credit goes to  Gerrit Grunwald.
 
+![](https://github.com/tonybeckett/TitaniumBlocks/blob/master/src/us/jaba/titaniumblocks/swing/demos/images/SignalRound300Demo.JPG?raw=true)
 
 
