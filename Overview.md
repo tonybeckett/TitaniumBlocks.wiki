@@ -1,5 +1,5 @@
 ### Code Organization
-Having tried to extend the SteelSeries I ended up creating a new library.
+Having tried to extend the SteelSeries I ended up creating a new library. The API is has changed.
 
 There are five main packages
 
