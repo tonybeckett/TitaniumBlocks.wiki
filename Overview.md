@@ -2,13 +2,13 @@ Code Organization
 
 There are five main packages
 
-1 Core      -  
+1 Core      -  This is the bulk of the library.
 
 2 Displays
 
-3 Extension
+3 Extension  - addons for glyphs
 
 4 FX
 
-5 Swing
+5 Swing   - The bulk of the demos
 
