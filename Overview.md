@@ -1,4 +1,4 @@
-Code Organization
+# Code Organization
 Having tried to extend the SteelSeries I ended up creating a new library.
 
 There are five main packages
