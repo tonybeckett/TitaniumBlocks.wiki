@@ -25,4 +25,4 @@ The core consists of the following packages
 * text
 * textures
 * threshold
-*tickmarks
+* tickmarks
