@@ -2,7 +2,8 @@ Welcome to the TitaniumBlocks wiki!
 
 This is a Java library providing swing dials and gauges.
 It is a refactoring/rewritting of the Java library SteelSeries.
-Much credit goes to  Gerrit Grunwald.
+Much credit goes to  Gerrit Grunwald. Using OOD and good SOLID 
+design make the dials much easier to change/extend.
 
 ![](https://github.com/tonybeckett/TitaniumBlocks/blob/master/src/us/jaba/titaniumblocks/swing/demos/images/SignalRound300Demo.JPG?raw=true)
 
