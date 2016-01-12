@@ -4,7 +4,7 @@ I tried to make the library easier to change and/or extend.
 
 There are five main packages
 
-1 Core      -  This is the bulk of the library.
+1 Core      -  This is the bulk of the library.  
                Model classes for each sub component of the dials.
                Factory classes for each type of sub component. 
 
