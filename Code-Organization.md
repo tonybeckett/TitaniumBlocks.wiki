@@ -4,10 +4,8 @@ I tried to make the library easier to change and/or extend.
 
 There are five main packages
 
-1 Core      -  This is the bulk of the library.  
-
+1 Core      -  This is the bulk of the library. 
                Model classes for each sub component of the dials.  
-
                Factory classes for each type of sub component. 
 
 2 Displays   - main dials classes - similar to the SteelSeries
@@ -17,5 +15,5 @@ There are five main packages
 
 4 FX  - future
 
-5 Swing   - The bulk of the demos
-            panels are facades 
+5 Swing   - The bulk of the demos.  
+            The panel classes are facades patterns. 
