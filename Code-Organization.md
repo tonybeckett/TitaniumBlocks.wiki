@@ -16,4 +16,4 @@ There are five main packages
 4 FX  - future
 
 5 Swing   - The bulk of the demos.  
-            The panel classes are facades patterns. 
+            The panel classes use the facade pattern. 
