@@ -14,6 +14,6 @@ design make the dials much easier to change/extend.
 
 ![](https://github.com/tonybeckett/TitaniumBlocks/blob/master/src/us/jaba/titaniumblocks/swing/demos/images/StopWatchDemo.JPG)
 
-![](https://github.com/tonybeckett/TitaniumBlocks/blob/master/src/us/jaba/titaniumblocks/swing/demos/images/CompassDemo.JPG)
+![](https://github.com/tonybeckett/TitaniumBlocks/blob/master/src/us/jaba/titaniumblocks/swing/demos/images/CompassDemo.jpg)
 
 ![](https://github.com/tonybeckett/TitaniumBlocks/blob/master/src/us/jaba/titaniumblocks/swing/demos/images/ThermometerDemo.JPG)
